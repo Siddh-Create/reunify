@@ -1,0 +1,5 @@
+{
+  "name": "Reunify",
+  "description": "An application that combines images of two different people into a new, single picture of them hugging. It uses AI to generate a photorealistic and emotionally resonant image.",
+  "requestFramePermissions": []
+}
